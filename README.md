@@ -1,5 +1,3 @@
-nandeshwarharsahd/readme.md
-
 # Hi, I'm Harshad Nandeshwar 👋
 
 ### Aspiring Data Analyst | Python | SQL | Power BI | Excel
